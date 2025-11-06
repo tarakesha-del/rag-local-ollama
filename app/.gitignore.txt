@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Vector DB
+db/
+
+# Local data (keep empty in git)
+data/compliance/*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
